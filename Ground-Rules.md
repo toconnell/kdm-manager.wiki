@@ -1,6 +1,8 @@
 http://KDM-Manager.com is designed to automate bookkeeping tasks without simulating gameplay.
 
-Functionally, what this means is that anything related to bookkeeping or campaign administration is fair game, while anything specifically related to actually playing the game is off-limits: the Settlement and Survivor Sheets are represented, for example, but Gear Grids and Tokens are not.
+Among other things, this means that the software does not use art assets from the game or reproduce the rule book in part or in whole.
+
+In terms of actual features and functionality, the basic idea is this: anything related to bookkeeping or campaign administration is fair game, while anything specifically related to actually playing the game is off-limits: the Settlement and Survivor Sheets are represented, for example, but Gear Grids and Tokens are not.
 
 While designing, developing and maintaining the features of the Manager, I always apply the following guidelines:
 

@@ -2,6 +2,11 @@ Welcome to the kdm-manager development wiki!
 
 For now, we're going to use this to track dev/deploy/update type issues and topics, though the scope may expand. No solid plans yet: just kind of playing it by ear.
 
+# General Info
+* [[About]] - kdm-manager is a campaign manager for "Monster" by Kingdom Death. 
+* [[Ground Rules]] - The Manager is a fan project that is totally unaffiliated with Kingdom Death. Accordingly, I follow some basic guidelines.
+* [[Development Roadmap]] - coming soon
+
 # Installation and Deployment Issues
 ## Installation
 * [[settings_private.cfg]] - If running a true production instance of the Manager, you'll need to create one of these files to store credentials for email users and CLI admin access.  

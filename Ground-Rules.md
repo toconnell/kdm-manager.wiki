@@ -2,7 +2,7 @@ http://KDM-Manager.com is designed to automate game tasks without simulating gam
 
 Functionally, what this means is that anything related to bookkeeping or campaign administration is fair game, while anything specifically related to actually playing the game is off-limits: the Settlement and Survivor Sheets are represented, for example, but Gear Grids and Tokens are not.
 
-While designing, developing and maintaining the features of the Manager, I used the following guidelines:
+While designing, developing and maintaining the features of the Manager, I always apply the following guidelines:
 
 * Representing Monster's visual assets is out of bounds: none of Kingdom Death's concept, game or other art will be used in any part of the Manager for any reason.
 * Relatedly, no story events (e.g. Intimacy, Bold, etc.) or tables (e.g. Severe Injury, Intimacy, hunt events, etc.) are or will be represented in KD:M Manager as forms or menus.

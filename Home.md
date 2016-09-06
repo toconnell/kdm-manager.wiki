@@ -4,6 +4,7 @@ For now, we're going to use this to track dev/deploy/update type issues and topi
 
 # General Info
 * [[About]] - kdm-manager is a campaign manager for "Monster" by Kingdom Death. 
+* [[Framework]] - kdm-manager does not leverage any frameworks or platforms. It is a DIY, "from scratch" hobby project. 
 * [[Ground Rules]] - The Manager is a fan project that is totally unaffiliated with Kingdom Death. Accordingly, I follow some basic guidelines.
 * [[Development Roadmap]] - coming soon
 

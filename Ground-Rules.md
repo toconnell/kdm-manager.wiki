@@ -1,17 +1,17 @@
-http://KDM-Manager.com is designed to automate bookkeeping tasks without simulating gameplay.
+http://KDM-Manager.com is intended to help _automate_ Monster's various bookkeeping and admin tasks without _simulating_ game play.
 
-At a general level, this means that the software does not represent art assets included in the game's printed materials or reproduce the rule book in part or in whole.
+Practically, this means that the software does not represent art assets included in the game's printed materials or reproduce the rule book in part or in whole.
 
-In terms of actual features and functionality, the basic idea is this: anything related to bookkeeping or campaign administration is fair game, while anything specifically related to actually playing the game is off-limits: the Settlement and Survivor Sheets are represented, for example, but Gear Grids and Tokens are not.
+In terms of actual features, functionality and the scope of the application, the basic idea is this: anything related to bookkeeping or campaign administration is fair game for implementation and/or representation within the Manager, while anything specifically related to actually playing the game is "off limits". The Settlement and Survivor Sheets are represented, for example, but Gear Grids and Tokens are not.
 
 While designing, developing and maintaining the features of the Manager, I always apply the following guidelines:
 
-* Representing Monster's visual assets is out of bounds: none of Kingdom Death's concept, game or other art will be used in any part of the Manager for any reason.
-* Relatedly, no story events (e.g. Intimacy, Bold, etc.) or tables (e.g. Severe Injury, Intimacy, hunt events, etc.) are or will be represented in KD:M Manager as forms or menus.
+* Representing Monster's visual assets is totally out of bounds: none of Kingdom Death's concept, rule book or other published art will be used in any part of the Manager for any reason.
+* Relatedly, no story event text or dice tables (e.g. "Age", "Bold", "Intimacy", the Severe Injury table, hunt events, etc.) are or will be represented in the Manager as forms or menus.
 * Representing Monster's written assets (e.g. flavor and rules text), however, is unavoidable.
-* Representing the game's business logic and rules is also unavoidable, and automating the management and application of those rules is one of the main goals of the Manager, however,
-* simulating gameplay by combining representations of business logic and written game assets is out of bounds.
-* Essentially, the rule of thumb, when designing features, was to ask whether using the feature would simulate flipping through the book, rolling the dice and/or comparing rules to cards and resolving events. 
+* Representing the game's business logic and rules is also unavoidable, and automating the management and application of those rules is one of the main goals of the Manager.
+
+Essentially, the rule of thumb, when designing features, is to ask whether using the feature would simulate flipping through the book, rolling the dice and/or comparing rules to cards and resolving events. 
 
 On one hand, a feature that presented a Gear Grid, for example, and automatically incremented hit box numbers on the Survivor Sheet when armor was added to it would cross this line: the gear cards and the gear grid are game assets, combining them with one another triggers business logic that affects a third asset and therefore simulates gameplay.
 

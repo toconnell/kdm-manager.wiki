@@ -21,5 +21,19 @@ In order to run `get_user`, follow these steps:
 1. From the client, make sure you've got `curl` installed, and then do this:
 
 ```
-$ curl kdm-manager.com/get_user?admin_key=YOURADMINKEY\&u_id=57b79ccc421aa927c48aaaaa > user_data.pickle
+$ curl kdm-manager.com/get_user?admin_key=YOURADMINKEY\&u_id=THEUSERSOBJECTID > user_data.pickle
 ```
+
+**NB:** make sure you escape the ampersand, or else bash will treat it literally and you'll get an error about missing the *u_id* parameter.
+
+This will dump all of the user's data (including avatars) into the new file, *user_data.pickle*, which you can then import into your local installation of the app, using `admin.py`:
+
+```
+toconnell@mona:~/kdm-manager/v1$ curl kdm-manager.com/get_user?admin_key=ADMINKEY\&u_id=USEROBJETIUD > 2016-06-12_userdata.pickle
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100  417k    0  417k    0     0   248k      0 --:--:--  0:00:01 --:--:--  248k
+toconnell@mona:~/kdm-manager/v1$ ./admin.py -i ~/qa/2016-06-12_userdata.pickle
+```
+
+If the user is not yours, i.e. and you do not know the password, the import command will ask you if you want to reset it to 'password'.

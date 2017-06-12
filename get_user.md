@@ -29,7 +29,7 @@ $ curl kdm-manager.com/get_user?admin_key=YOURADMINKEY\&u_id=THEUSERSOBJECTID > 
 This will dump all of the user's data (including avatars) into the new file, *user_data.pickle*, which you can then import into your local installation of the app, using `admin.py`:
 
 ```
-toconnell@mona:~/kdm-manager/v1$ curl kdm-manager.com/get_user?admin_key=ADMINKEY\&u_id=USEROBJETIUD > 2016-06-12_userdata.pickle
+toconnell@mona:~/kdm-manager/v1$ curl kdm-manager.com/get_user?admin_key=ADMINKEY\&u_id=USEROBJCETID > 2016-06-12_userdata.pickle
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
 100  417k    0  417k    0     0   248k      0 --:--:--  0:00:01 --:--:--  248k

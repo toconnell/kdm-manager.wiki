@@ -17,6 +17,7 @@ For now, we're going to use this to track dev/deploy/update type issues and topi
 * [[run_mode]] - The Manager can currently be put into a "production" or "downtime" run mode using the built-in `init_script` script.
 
 # Administration and Development
+* [[logrotate]] - Neither the Manager nor the API create log rotation config on installation. Here are some recommendations for simple log rotation configs.
 
 ## Development and QA
 * [[get_user]] - download a user's data via CLI (e.g. using curl) to a remove machine

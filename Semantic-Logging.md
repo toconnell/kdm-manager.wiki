@@ -4,17 +4,20 @@ Initialized user assets (e.g. settlement and survivor objects) have a method cal
 
 The _log_event()_ method accepts keyword arguments and uses them to compose a human-readable "sentence". The method supports the following kwargs:
 
-* agent - who (or what) is doing the logging
-* action - the "verb" of the log line
-* key - the attribute of the asset being updated/changed/created/etc.
-* value - the new or incoming data
-* event_type - the nature of the event
+* `action` - the "verb" of the log line
+* `agent` - who (or what) is doing the logging
+* `event_type` - the nature of the event
+* `key` - the attribute of the asset being updated/changed/created/etc.
+* `value` - the new or incoming data
 
 Of those, `action`, `key` and `value` are the most important: if they are specified, the API will create a coherent/readable sentence in the Event Log.
 
-## The `action` parameter
+**Important!** If `action`, `key` or `value` __are not__ specified in your call, the `Models.log_event()` method will try to "guess" them by using `inspect.currentframe()` to get the caller method and parse it. This mostly works, except when it doesn't, if you take my meaning.
 
-This parameter is optional†, but highly-recommended. 
+Best to avoid potential silliness and just specify them.
+
+
+## The `action` parameter
 
 This should be a string that represents the what is happening in the event and will drive the "verb" of the log line.
 
@@ -37,11 +40,27 @@ Incoming `action` strings are processed through a helper method, `utils.action_k
 
 The `utils.action_keyword()` method is case-insensitive.
 
-> † If the `action` kwarg is not defined, the `Models.log_event()` method will try to "guess" it by using `inspect.currentframe()` to get the caller method and parse it. This mostly works, except when it doesn't, if you take my meaning. Best to avoid potential silliness and just specify an `action`.
+## The `agent` parameter
+
+This is the agency responsible for the event. In most cases, this is the application user who called the method that made the call to __log_event()__
+
+Which is to say that, generally speaking, you **do not** want to specify this one when calling __log_event()__. 
+
+(Unless you really know what you're doing.)
 
 ## The `key` parameter
 
+This is the attribute of the asset that is changed, updated, created, etc. by the event that you're logging.
+
+In our standard example, "Locations" is the `key:
+
+> demo@kdm-manager.com added 'Lantern Hoard' to Settlement __**Locations**__.
+
+
+
 ## The `value` parameter
+
+## The `event_type` parameter
 
 ## No parameters
 

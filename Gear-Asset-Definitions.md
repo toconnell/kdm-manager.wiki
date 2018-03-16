@@ -12,8 +12,10 @@ Additionally, unlike the attributes on other types of asset definitions, most of
 |`affinities`|O|dict|See detailed spec below.|
 |`affinity_bonus`|O|dict|See detailed spec below.|
 |`accuracy`|O|int||
+|`armor`|O|int||
 |`desc`|O|str||
 |`expansion`|O|str|Should be the handle of an existing expansion asset definition.|
+|`location`|O|str|Value should be 'head', 'body', 'waist', 'arms' or 'legs'|
 |`keywords`|O|list|Value is a list of strings, e.g. `['weapon','melee','bone']`.|
 |`name`|**R**|str||
 |`recipes`|O|list|See detailed spec below.|

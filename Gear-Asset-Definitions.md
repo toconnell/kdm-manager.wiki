@@ -122,6 +122,13 @@ These dicts basically list requirements. For example:
         'strength': 2,
     },
 ```
-The `locations` list is a list of Location asset handles and `innovations` is the same (but for Innovations).
 
-`resource_types` is a dict where each key is a resource type handle and how many of that type are required; `resource_handles are the same thing, except it wants existing Resource asset definition handles.
+The following data elements can be specified in an individual recipe. `list` items should be lists of existing asset handles (of the appropriate asset type); `dict` type items should be simple dicts where the key is an asset handle of the appropriate family and the value is an int:
+
+|key|type|comment|
+|---|---|---|
+|gear_handles|dict||
+|locations|list||
+|innovations|list||
+|resource_handles|dict||
+|resource_types|dict||

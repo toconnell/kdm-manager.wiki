@@ -19,7 +19,7 @@ Consider a simple Settlement Event log line:
 
 To create this, our `settlements.Settlement` object method would call:
 
-`self.log_event(action='add', key='Locations', value='Lantern Hoard')`
+`self.log_event(action='add', key='Locations', value='Lantern Hoard', event_type='add_location')`
 
 ### Behind the scenes
 
@@ -131,12 +131,23 @@ In our standard example, "Locations" is the `key`:
 
 > demo@kdm-manager.com added 'Lantern Hoard' to Settlement __**Locations**__.
 
-
-
 ### The `value` parameter
+
+This is the thing that's new.
+
+In the example discussed here, the `value` is the string "Lantern Hoard". 
+
+**Important!** Leaving this undefined will not cause an error, but it will result in a weird-/broken-looking sentence:
+
+> demo@kdm-manager.com added 'UNKNOWN' to Settlement Locations.
 
 ### The `event_type` parameter
 
+All things being equal, this should be the name of the method that is doing the action that we're recording with the event. 
+
+If, for example, we're calling `models.settlements.Settlement.add_location()` to add a location to the settlement's locations, when we call `self.log_event()` at the end of our `add_location()` call, we want to specify the `event_type` as 'add_location', i.e. the name of the caller method.
+
+Generally speaking, _this can be left undefined_, since the `log_event()` method parses "caller" frames to determine the name of the method calling it. 
 
 
 # Legacy, string-based logging
@@ -147,4 +158,6 @@ For legacy purposes, this method supports simplistic, string-based logging:
 In such cases, the first parameter should be a string that is intended to be entered directly into the settlement's Event Log.
 
 **Important!** This is not the preferred way to do settlement Event Logging and should not be used.
+
+(Seriously don't do it.)
 

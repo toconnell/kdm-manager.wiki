@@ -8,16 +8,16 @@ Gear asset definitions are complex, but are fairly flat.
 |---|---|---|---|
 |`affinities`|O|dict|See detailed spec below.|
 |`affinity_bonus`|O|dict|See detailed spec below.|
-|`accuracy`|int|O||
-|`desc`|str|O||
-|`expansion`|str|O|Should be the handle of an existing expansion asset definition.|
+|`accuracy`|O|int||
+|`desc`|O|str||
+|`expansion`|O|str|Should be the handle of an existing expansion asset definition.|
 |`keywords`|list|O|Value is a list of strings, e.g. `['weapon','melee','bone']`.|
-|`name`|str|**R**||
-|`recipes`|list|O|See detailed spec below.|
-|`rules`|list|O|Value is a list of strings, e.g. `['Sharp','Frail']`.|
-|`speed`|int|O||
-|`strength`|int|O||
-|`type`|str|**R**|Should be the handle of an existing location asset definition. Will ultimately become the asset's `sub_type` value when serialized (i.e. because `type` will be 'gear').|
+|`name`|**R**|str||
+|`recipes`|O|list|See detailed spec below.|
+|`rules`|O|list|Value is a list of strings, e.g. `['Sharp','Frail']`.|
+|`speed`|O|int||
+|`strength`|O|int||
+|`type`|**R**|str|Should be the handle of an existing location asset definition. Will ultimately become the asset's `sub_type` value when serialized (i.e. because `type` will be 'gear').|
 
 ## The `affinities` dict
 

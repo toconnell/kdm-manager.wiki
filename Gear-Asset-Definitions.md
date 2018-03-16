@@ -22,6 +22,8 @@ Additionally, unlike the attributes on other types of asset definitions, most of
 |`strength`|O|int||
 |`type`|**R**|str|Should be the handle of an existing location asset definition. Will ultimately become the asset's `sub_type` value when serialized (i.e. because `type` will be 'gear').|
 
+Members of the `keywords` and `rules` lists _are not evaluated by the API_, e.g. validated against a list of known/possible values. They're basically a free-for-all.
+
 ## The `affinities` dict
 
 Should only contain one each of the following keys: `top`, `left`, `right` and `bottom`. Each key's value should be an affinity, e.g. 'red', 'blue' or 'green'.

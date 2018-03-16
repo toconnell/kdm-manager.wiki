@@ -4,20 +4,20 @@ Gear asset definitions are complex, but are fairly flat.
 
 ## Data model
 
-|key|type|note/comment|
-|---|---|---|
-|`affinities`|dict|See detailed spec below.|
-|`affinity_bonus`|dict|See detailed spec below.|
-|`accuracy`|int||
-|`desc`|str||
-|`expansion`|str|Should be the handle of an existing expansion asset definition.|
-|`keywords`|list|Value is a list of strings, e.g. `['weapon','melee','bone']`.|
-|`name`|str||
-|`recipes`|list|See detailed spec below.|
-|`rules`|list|Value is a list of strings, e.g. `['Sharp','Frail']`.|
-|`speed`|int||
-|`strength`|int||
-|`type`|str|Should be the handle of an existing location asset definition. Will ultimately become the asset's `sub_type` value when serialized (i.e. because `type` will be 'gear').|
+|key|R/O|type|note/comment|
+|---|---|---|---|
+|`affinities`|O|dict|See detailed spec below.|
+|`affinity_bonus`|O|dict|See detailed spec below.|
+|`accuracy`|int|O||
+|`desc`|str|O||
+|`expansion`|str|O|Should be the handle of an existing expansion asset definition.|
+|`keywords`|list|O|Value is a list of strings, e.g. `['weapon','melee','bone']`.|
+|`name`|str|**R**||
+|`recipes`|list|O|See detailed spec below.|
+|`rules`|list|O|Value is a list of strings, e.g. `['Sharp','Frail']`.|
+|`speed`|int|O||
+|`strength`|int|O||
+|`type`|str|**R**|Should be the handle of an existing location asset definition. Will ultimately become the asset's `sub_type` value when serialized (i.e. because `type` will be 'gear').|
 
 ## The `affinities` dict
 
@@ -92,7 +92,7 @@ Finally, mixing and matching `puzzle` and `complete` is totally fine, as in the 
     },
 ```
 
-## The `recipe` dict
+## The `recipes` dict
 These dicts basically list requirements. For example:
 
 ```

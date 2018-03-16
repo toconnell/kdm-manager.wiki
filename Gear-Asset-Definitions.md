@@ -10,10 +10,10 @@ Gear asset definitions are complex, but are fairly flat.
 |`accuracy`|int||
 |`desc`|str||
 |`expansion`|str|Should be the handle of an existing expansion asset definition.|
-|`keywords`|list|Value is a list of strings, e.g. ['weapon','melee','bone']|
+|`keywords`|list|Value is a list of strings, e.g. `['weapon','melee','bone']`.|
 |`name`|str||
 |`recipes`|list|Value is a list of dicts, see below.|
-|`rules`|list|Value is a list of strings, e.g. ['Sharp','Frail']|
+|`rules`|list|Value is a list of strings, e.g. `['Sharp','Frail']`.|
 |`speed`|int||
 |`strength`|int||
 |`type`|str|Should be the handle of an existing location asset definition. Will ultimately become the asset's `sub_type` value when serialized (i.e. because `type` will be 'gear').|

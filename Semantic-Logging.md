@@ -12,7 +12,32 @@ The _log_event()_ method accepts keyword arguments and uses them to compose a hu
 
 Of those, `action`, `key` and `value` are the most important: if they are specified, the API will create a coherent/readable sentence in the Event Log.
 
-## `action` kwarg
+## The `action` parameter
+
+This should be a string that represents the what is happening in the event and will drive the "verb" of the log line.
+
+To create a log line such as, "demo@kdm-manager.com added 'Lantern Hoard' to Settlement Locations", you would use the action value, "add", e.g. `action='add'`.
+
+This `action` will ultimately drive not only the verb of your event, but also the preposition of it. In the example:
+
+> demo@kdm-manager.com **added** 'Lantern Hoard' **to** Settlement Locations
+
+The preposition is a consequence of the `action` value.
+
+Incoming `action` strings are processed through a helper method, `utils.action_keyword()`, which basically is a translation table that converts a string into a verb/preposition tuple:
+
+```
+    if kw in ['add','added','adds']:                
+        output = ("added", "to")
+    elif kw in ['rm','remove']:
+        ...
+```
+
+The `utils.action_keyword()` method is case-insensitive.
+
+## The `key` parameter
+
+## The `value` parameter
 
 ## No parameters
 

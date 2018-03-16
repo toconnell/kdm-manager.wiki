@@ -15,7 +15,7 @@ The `Models.UserAsset.log_event()` method is how we do Semantic Settlement Event
 
 Consider a simple Settlement Event log line:
 
-> demo@kdm-manager.com 'Lantern Hoard' Settlement Locations.
+> demo@kdm-manager.com added 'Lantern Hoard' Settlement Locations.
 
 To create this, our `settlements.Settlement` object method would call:
 

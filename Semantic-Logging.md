@@ -22,7 +22,7 @@ To create a log line such as, "demo@kdm-manager.com added 'Lantern Hoard' to Set
 
 This `action` will ultimately drive not only the verb of your event, but also the preposition of it. In the example:
 
-> demo@kdm-manager.com _added_ 'Lantern Hoard' _to_ Settlement Locations
+> demo@kdm-manager.com __added__ 'Lantern Hoard' __to__ Settlement Locations
 
 The preposition "to" is determined by the `action` value "added".
 

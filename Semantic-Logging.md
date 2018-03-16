@@ -14,15 +14,17 @@ Of those, `action`, `key` and `value` are the most important: if they are specif
 
 ## The `action` parameter
 
+This parameter is optional*, but highly-recommended. 
+
 This should be a string that represents the what is happening in the event and will drive the "verb" of the log line.
 
 To create a log line such as, "demo@kdm-manager.com added 'Lantern Hoard' to Settlement Locations", you would use the action value, "add", e.g. `action='add'`.
 
 This `action` will ultimately drive not only the verb of your event, but also the preposition of it. In the example:
 
-> demo@kdm-manager.com **added** 'Lantern Hoard' **to** Settlement Locations
+> demo@kdm-manager.com _added_ 'Lantern Hoard' _to_ Settlement Locations
 
-The preposition is a consequence of the `action` value.
+The preposition "to" is determined by the `action` value "added".
 
 Incoming `action` strings are processed through a helper method, `utils.action_keyword()`, which basically is a translation table that converts a string into a verb/preposition tuple:
 
@@ -34,6 +36,8 @@ Incoming `action` strings are processed through a helper method, `utils.action_k
 ```
 
 The `utils.action_keyword()` method is case-insensitive.
+
+* If the `action` kwarg is not defined, the `Models.log_event()` method will try to "guess" it by using `inspect.currentframe()` to get the caller method and parse it. This mostly works, except when it doesn't, if you take my meaning. Best to avoid potential silliness and just specify an `action`.
 
 ## The `key` parameter
 

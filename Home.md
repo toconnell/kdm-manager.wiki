@@ -19,5 +19,9 @@ For now, we're going to use this to track dev/deploy/update type issues and topi
 # Administration and Development
 * [[logrotate]] - Neither the Manager nor the API create log rotation config on installation. Here are some recommendations for simple log rotation configs.
 
-## Development and QA
-* [[get_user]] - download a user's data via CLI (e.g. using curl) to a remove machine
+## Logging
+* [[Semantic Logging]] using the _log_event()_ method. Starting with release 2.59.1140 (December 14th, 2017), the API supports both legacy, string-based logging as well as and parameter-based ("semantic") logging. 
+
+## QA
+* [[clone_user.py]] - a CLI script that can be used to clone one or more production users to a remote/dev machine
+* [[get_user]] - download a user's data via CLI (e.g. using curl) to a remote machine

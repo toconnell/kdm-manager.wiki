@@ -19,7 +19,7 @@ Consider a simple Settlement Event log line:
 
 To create this, our `settlements.Settlement` object method would call:
 
-`self.log_event(action='add', key='locations', value='Lantern Hoard')`
+`self.log_event(action='add', key='Locations', value='Lantern Hoard')`
 
 ### Behind the scenes
 
@@ -35,7 +35,7 @@ The example syntax above, for example, gets you something like this:
         "modified": {
             "attribute": {
                 "key_pretty": "Locations",
-                "key": "locations",
+                "key": "Locations",
                 "value": "Lantern Hoard",
                 "value_pretty": "Lantern Hoard"
             },
@@ -72,7 +72,7 @@ The example syntax above, for example, gets you something like this:
     },
 ```
 
-## Paramaters
+## Parameters
 
 The `log_event()` method accepts keyword arguments and uses them to compose a human-readable "sentence". The method supports the following kwargs:
 
@@ -84,7 +84,7 @@ The `log_event()` method accepts keyword arguments and uses them to compose a hu
 
 Of those, `action`, `key` and `value` are the most important: if they are specified, the API will create a coherent/readable sentence in the Event Log.
 
-**Important!** If `action`, `key` or `value` __are not__ specified in your call, the `Models.log_event()` method will try to "guess" them by using `inspect.currentframe()` to get the caller method and parse it. This mostly works, except when it doesn't, if you take my meaning.
+**Important!** If `action`, `key` or `value` __are not__ specified in your call, the `log_event()` method will try to "guess" them by using `inspect.currentframe()` to get the caller method and parse it. This mostly works, except when it doesn't, if you take my meaning.
 
 Best to avoid potential silliness and just specify them.
 
@@ -98,13 +98,11 @@ Finally, though this is not recommended, the method also supports a "no paramete
 
 This should be a string that represents the what is happening in the event and will drive the "verb" of the log line.
 
-To create a log line such as, "demo@kdm-manager.com added 'Lantern Hoard' to Settlement Locations", you would use the action value, "add", e.g. `action='add'`.
+The `action` will ultimately drive not only the verb of your event, but also the preposition of it. In our example event:
 
-This `action` will ultimately drive not only the verb of your event, but also the preposition of it. In the example:
+> demo@kdm-manager.com __**added**__ 'Lantern Hoard' __**to**__ Settlement Locations.
 
-> demo@kdm-manager.com __**added**__ 'Lantern Hoard' __**to**__ Settlement Locations
-
-The preposition "to" is determined by the `action` value "added".
+...the preposition "to" is determined by the `action` value "added".
 
 Incoming `action` strings are processed through a helper method, `utils.action_keyword()`, which basically is a translation table that converts a string into a verb/preposition tuple:
 
@@ -129,7 +127,7 @@ Which is to say that, generally speaking, you **do not** want to specify this on
 
 This is the attribute of the asset that is changed, updated, created, etc. by the event that you're logging.
 
-In our standard example, "Locations" is the `key:
+In our standard example, "Locations" is the `key`:
 
 > demo@kdm-manager.com added 'Lantern Hoard' to Settlement __**Locations**__.
 

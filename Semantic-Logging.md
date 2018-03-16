@@ -37,7 +37,7 @@ Incoming `action` strings are processed through a helper method, `utils.action_k
 
 The `utils.action_keyword()` method is case-insensitive.
 
-* If the `action` kwarg is not defined, the `Models.log_event()` method will try to "guess" it by using `inspect.currentframe()` to get the caller method and parse it. This mostly works, except when it doesn't, if you take my meaning. Best to avoid potential silliness and just specify an `action`.
+> * If the `action` kwarg is not defined, the `Models.log_event()` method will try to "guess" it by using `inspect.currentframe()` to get the caller method and parse it. This mostly works, except when it doesn't, if you take my meaning. Best to avoid potential silliness and just specify an `action`.
 
 ## The `key` parameter
 

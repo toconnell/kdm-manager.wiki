@@ -130,5 +130,6 @@ The following data elements can be specified in an individual recipe. `list` ite
 |gear_handles|dict||
 |locations|list||
 |innovations|list||
+|quarries|list||
 |resource_handles|dict||
 |resource_types|dict||

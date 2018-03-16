@@ -14,7 +14,7 @@ Additionally, unlike the attributes on other types of asset definitions, most of
 |`accuracy`|O|int||
 |`desc`|O|str||
 |`expansion`|O|str|Should be the handle of an existing expansion asset definition.|
-|`keywords`O||list|Value is a list of strings, e.g. `['weapon','melee','bone']`.|
+|`keywords`|O|list|Value is a list of strings, e.g. `['weapon','melee','bone']`.|
 |`name`|**R**|str||
 |`recipes`|O|list|See detailed spec below.|
 |`rules`|O|list|Value is a list of strings, e.g. `['Sharp','Frail']`.|
